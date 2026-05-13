@@ -1,0 +1,77 @@
+"app.name" = "磁盘占用";
+
+"alert.cache_save_failed.title" = "缓存保存失败";
+"alert.cache_update_failed.title" = "缓存更新失败";
+"alert.scan_failed.title" = "分析失败";
+"alert.trash.title" = "移到废纸篓？";
+"alert.trash.message.format" = "%@\n%@\n\n会从当前视图和缓存中移除；如需恢复，可在 Finder 的废纸篓里还原。";
+"alert.trash_failed.title" = "无法移到废纸篓";
+
+"breadcrumb.root" = "根目录";
+
+"button.cancel" = "取消";
+"button.choose_directory" = "选择目录";
+"button.choose_directory_analyze" = "选择目录分析";
+"button.ok" = "好";
+"button.open" = "打开";
+"button.rescan" = "重新扫描";
+"button.show_in_finder" = "在 Finder 中显示";
+"button.trash" = "移到废纸篓";
+"button.trash_ellipsis" = "移到废纸篓...";
+
+"detail.current_level" = "当前层级";
+"detail.item_count.format" = "%d 项 · %@";
+
+"empty.history" = "还没有历史记录";
+"empty.subtitle" = "分析结果会自动缓存到历史记录，下次打开同一目录会先显示缓存。";
+"empty.title" = "选择目录查看空间占用";
+
+"header.choose_directory" = "选择目录";
+
+"help.choose_directory" = "选择目录";
+"help.go_up" = "上一级";
+"help.trash" = "移到废纸篓";
+
+"history.file_count.format" = "%d 文件";
+
+"kind.directory" = "文件夹";
+"kind.file" = "文件";
+"kind.other" = "其他";
+"kind.symlink" = "链接";
+
+"menu.choose_directory" = "选择目录...";
+
+"panel.prompt" = "分析";
+"panel.title" = "选择要分析的目录";
+
+"progress.completed" = "完成";
+"progress.counting" = "正在统计文件数量";
+"progress.failed" = "失败";
+"progress.idle" = "准备中";
+"progress.loading_cache" = "正在读取缓存";
+"progress.message.cache_loaded" = "已读取缓存";
+"progress.message.counting_entries" = "正在统计条目数量...";
+"progress.message.counting_path.format" = "统计中：%@";
+"progress.message.loading_cache" = "正在读取缓存...";
+"progress.message.scan_completed" = "分析完成";
+"progress.message.scanning_sizes" = "正在扫描文件大小...";
+"progress.scanning" = "正在计算空间占用";
+
+"search.placeholder" = "搜索当前层级";
+
+"stat.file_count" = "文件数";
+"stat.total_usage" = "总占用";
+
+"status.cache_directory_failed.format" = "无法创建缓存目录：%@";
+"status.cache_fresh" = "目录看起来未变化";
+"status.cache_load_failed.format" = "缓存读取失败，正在重新分析：%@";
+"status.cache_loaded.format" = "已加载缓存：%@，%@。";
+"status.cache_stale" = "目录可能已变化，可点重新扫描";
+"status.choose_directory" = "选择一个目录开始分析。";
+"status.scan_completed.format" = "分析完成：%@，%@，%d 个文件。";
+"status.scan_failed.format" = "分析失败：%@";
+"status.scanning.format" = "正在分析：%@";
+"status.trash_missing" = "已移到废纸篓，但当前缓存中没有找到该条目。";
+"status.trash_success.format" = "已移到废纸篓：%@";
+
+"treemap.empty" = "当前层级没有可显示的子项";

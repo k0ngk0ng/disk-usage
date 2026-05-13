@@ -1,0 +1,77 @@
+"app.name" = "Disk Usage";
+
+"alert.cache_save_failed.title" = "Cache Save Failed";
+"alert.cache_update_failed.title" = "Cache Update Failed";
+"alert.scan_failed.title" = "Analysis Failed";
+"alert.trash.title" = "Move to Trash?";
+"alert.trash.message.format" = "%@\n%@\n\nThis removes it from the current view and cache. You can restore it from Finder Trash.";
+"alert.trash_failed.title" = "Could Not Move to Trash";
+
+"breadcrumb.root" = "Root";
+
+"button.cancel" = "Cancel";
+"button.choose_directory" = "Choose Folder";
+"button.choose_directory_analyze" = "Choose Folder to Analyze";
+"button.ok" = "OK";
+"button.open" = "Open";
+"button.rescan" = "Rescan";
+"button.show_in_finder" = "Show in Finder";
+"button.trash" = "Move to Trash";
+"button.trash_ellipsis" = "Move to Trash...";
+
+"detail.current_level" = "Current Level";
+"detail.item_count.format" = "%d items · %@";
+
+"empty.history" = "No history yet";
+"empty.subtitle" = "Scan results are cached in history and shown first when you reopen the same folder.";
+"empty.title" = "Choose a folder to inspect disk usage";
+
+"header.choose_directory" = "Choose Folder";
+
+"help.choose_directory" = "Choose Folder";
+"help.go_up" = "Go Up";
+"help.trash" = "Move to Trash";
+
+"history.file_count.format" = "%d files";
+
+"kind.directory" = "Folder";
+"kind.file" = "File";
+"kind.other" = "Other";
+"kind.symlink" = "Link";
+
+"menu.choose_directory" = "Choose Folder...";
+
+"panel.prompt" = "Analyze";
+"panel.title" = "Choose a folder to analyze";
+
+"progress.completed" = "Done";
+"progress.counting" = "Counting files";
+"progress.failed" = "Failed";
+"progress.idle" = "Preparing";
+"progress.loading_cache" = "Reading cache";
+"progress.message.cache_loaded" = "Cache loaded";
+"progress.message.counting_entries" = "Counting entries...";
+"progress.message.counting_path.format" = "Counting: %@";
+"progress.message.loading_cache" = "Reading cache...";
+"progress.message.scan_completed" = "Analysis complete";
+"progress.message.scanning_sizes" = "Scanning file sizes...";
+"progress.scanning" = "Calculating disk usage";
+
+"search.placeholder" = "Search current level";
+
+"stat.file_count" = "Files";
+"stat.total_usage" = "Total";
+
+"status.cache_directory_failed.format" = "Could not create cache directory: %@";
+"status.cache_fresh" = "Folder appears unchanged";
+"status.cache_load_failed.format" = "Cache failed to load. Reanalyzing: %@";
+"status.cache_loaded.format" = "Loaded cache: %@, %@.";
+"status.cache_stale" = "Folder may have changed. Rescan to refresh.";
+"status.choose_directory" = "Choose a folder to start analyzing.";
+"status.scan_completed.format" = "Analysis complete: %@, %@, %d files.";
+"status.scan_failed.format" = "Analysis failed: %@";
+"status.scanning.format" = "Analyzing: %@";
+"status.trash_missing" = "Moved to Trash, but this item was not found in the current cache.";
+"status.trash_success.format" = "Moved to Trash: %@";
+
+"treemap.empty" = "No visible child items in this level";

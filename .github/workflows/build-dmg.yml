@@ -2,12 +2,8 @@ name: Build DMG
 
 on:
   push:
-    branches:
-      - main
     tags:
-      - "v*"
-  pull_request:
-  workflow_dispatch:
+      - "*"
 
 permissions:
   contents: write
@@ -25,22 +21,12 @@ jobs:
         id: version
         shell: bash
         run: |
-          if [[ "$GITHUB_REF" == refs/tags/* ]]; then
-            version="$GITHUB_REF_NAME"
-          else
-            version="${GITHUB_SHA::7}"
-          fi
-          app_version="${version#v}"
-          if [[ ! "$app_version" =~ ^[0-9]+(\.[0-9]+){0,2}$ ]]; then
-            app_version="0.1.0"
-          fi
-          echo "version=$version" >> "$GITHUB_OUTPUT"
-          echo "app_version=$app_version" >> "$GITHUB_OUTPUT"
+          echo "version=$GITHUB_REF_NAME" >> "$GITHUB_OUTPUT"
 
       - name: Build DMG
         env:
           VERSION: ${{ steps.version.outputs.version }}
-          APP_VERSION: ${{ steps.version.outputs.app_version }}
+          APP_VERSION: ${{ steps.version.outputs.version }}
           BUILD_NUMBER: ${{ github.run_number }}
         run: ./scripts/package_dmg.sh
 
@@ -52,7 +38,6 @@ jobs:
           if-no-files-found: error
 
       - name: Publish release asset
-        if: startsWith(github.ref, 'refs/tags/')
         uses: softprops/action-gh-release@v2
         with:
           files: build/*.dmg

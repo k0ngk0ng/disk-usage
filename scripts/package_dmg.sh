@@ -12,15 +12,8 @@ if [ -z "${VERSION:-}" ]; then
 fi
 VERSION="${VERSION//\//-}"
 
-if [ -z "${APP_VERSION:-}" ]; then
-  version_without_v="${VERSION#v}"
-  if [[ "$version_without_v" =~ ^[0-9]+(\.[0-9]+){0,2}$ ]]; then
-    export APP_VERSION="$version_without_v"
-  fi
-fi
-
 export APP_NAME
-export APP_VERSION="${APP_VERSION:-0.1.0}"
+export APP_VERSION="${APP_VERSION:-$VERSION}"
 export BUILD_NUMBER="${BUILD_NUMBER:-1}"
 
 APP_DIR="$BUILD_DIR/${APP_NAME}.app"

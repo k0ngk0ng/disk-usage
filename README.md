@@ -29,3 +29,15 @@ swift build
 ```text
 build/Disk Usage.app
 ```
+
+打包成 `.dmg`：
+
+```bash
+./scripts/package_dmg.sh
+```
+
+生成的镜像在：
+
+```text
+build/DiskUsage-<version>.dmg
+```

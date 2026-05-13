@@ -2,8 +2,11 @@
 set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
-APP_NAME="Disk Usage"
-BUNDLE_ID="com.k0ngk0ng.disk-usage"
+APP_NAME="${APP_NAME:-Disk Usage}"
+BUNDLE_ID="${BUNDLE_ID:-com.k0ngk0ng.disk-usage}"
+APP_VERSION="${APP_VERSION:-0.1.0}"
+BUILD_NUMBER="${BUILD_NUMBER:-1}"
+EXECUTABLE_NAME="DiskUsage"
 
 cd "$ROOT_DIR"
 swift build -c release
@@ -14,8 +17,8 @@ CONTENTS_DIR="$APP_DIR/Contents"
 
 rm -rf "$APP_DIR"
 mkdir -p "$CONTENTS_DIR/MacOS" "$CONTENTS_DIR/Resources"
-cp "$BIN_DIR/DiskUsage" "$CONTENTS_DIR/MacOS/DiskUsage"
-chmod +x "$CONTENTS_DIR/MacOS/DiskUsage"
+cp "$BIN_DIR/$EXECUTABLE_NAME" "$CONTENTS_DIR/MacOS/$EXECUTABLE_NAME"
+chmod +x "$CONTENTS_DIR/MacOS/$EXECUTABLE_NAME"
 
 for resource_bundle in "$BIN_DIR"/DiskUsage_*.bundle; do
   [ -e "$resource_bundle" ] || continue
@@ -31,7 +34,7 @@ cat > "$CONTENTS_DIR/Info.plist" <<PLIST
   <key>CFBundleDevelopmentRegion</key>
   <string>en</string>
   <key>CFBundleExecutable</key>
-  <string>DiskUsage</string>
+  <string>${EXECUTABLE_NAME}</string>
   <key>CFBundleIdentifier</key>
   <string>${BUNDLE_ID}</string>
   <key>CFBundleInfoDictionaryVersion</key>
@@ -48,9 +51,9 @@ cat > "$CONTENTS_DIR/Info.plist" <<PLIST
   <key>CFBundlePackageType</key>
   <string>APPL</string>
   <key>CFBundleShortVersionString</key>
-  <string>0.1.0</string>
+  <string>${APP_VERSION}</string>
   <key>CFBundleVersion</key>
-  <string>1</string>
+  <string>${BUILD_NUMBER}</string>
   <key>LSMinimumSystemVersion</key>
   <string>13.0</string>
   <key>NSHighResolutionCapable</key>
